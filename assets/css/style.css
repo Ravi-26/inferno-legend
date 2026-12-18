@@ -1,0 +1,1784 @@
+/* =====================================================
+   INFERNO LEGEND
+   GLOBAL STYLES
+   ===================================================== */
+
+
+/* =====================================================
+   ROOT VARIABLES
+   ===================================================== */
+
+:root {
+
+    --midnight-blue: #0B132B;
+    --steel-blue: #4682B4;
+    --deep-blue: #101D3A;
+    --electric-blue: #1677FF;
+    --bright-blue: #2491FF;
+
+    --dark-black: #050914;
+    --soft-black: #080D1A;
+
+    --white: #FFFFFF;
+    --light-gray: #D9E2F2;
+    --muted-gray: #8D9BB5;
+
+    --border-blue: rgba(70, 130, 180, 0.35);
+
+    --glass-background: rgba(16, 29, 58, 0.75);
+
+    --transition: all 0.3s ease;
+
+}
+
+
+/* =====================================================
+   GLOBAL
+   ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(22, 119, 255, 0.10),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom left,
+            rgba(70, 130, 180, 0.08),
+            transparent 35%
+        ),
+        var(--dark-black);
+
+    color: var(--white);
+
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+
+}
+
+
+/* =====================================================
+   HEADINGS
+   ===================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+    font-family: "Orbitron", sans-serif;
+
+    color: var(--white);
+
+}
+
+
+p {
+
+    color: var(--light-gray);
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+}
+
+
+/* =====================================================
+   NAVBAR
+   ===================================================== */
+
+.inferno-navbar {
+
+    background: rgba(5, 9, 20, 0.92);
+
+    backdrop-filter: blur(15px);
+
+    -webkit-backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid var(--border-blue);
+
+    box-shadow:
+        0 5px 30px rgba(0, 0, 0, 0.35);
+
+}
+
+
+/* =====================================================
+   BRAND
+   ===================================================== */
+
+.inferno-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    color: var(--white) !important;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 1.2rem;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.brand-flame {
+
+    font-size: 1.7rem;
+
+    filter:
+        drop-shadow(
+            0 0 8px rgba(255, 100, 0, 0.5)
+        );
+
+}
+
+
+.brand-text span {
+
+    color: var(--bright-blue);
+
+}
+
+
+/* =====================================================
+   NAVIGATION LINKS
+   ===================================================== */
+
+.navbar-nav {
+
+    gap: 4px;
+
+}
+
+
+.nav-link {
+
+    position: relative;
+
+    color: var(--light-gray) !important;
+
+    padding: 10px 12px !important;
+
+    font-size: 0.88rem;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+
+}
+
+
+.nav-link i {
+
+    margin-right: 5px;
+
+}
+
+
+.nav-link:hover {
+
+    color: var(--white) !important;
+
+}
+
+
+.nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 12px;
+
+    right: 12px;
+
+    bottom: 2px;
+
+    height: 2px;
+
+    background: var(--electric-blue);
+
+    transform: scaleX(0);
+
+    transform-origin: center;
+
+    transition: var(--transition);
+
+}
+
+
+.nav-link:hover::after {
+
+    transform: scaleX(1);
+
+}
+
+
+/* =====================================================
+   LOGIN BUTTON
+   ===================================================== */
+
+.btn-inferno {
+
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--electric-blue),
+            #1557C0
+        );
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    border-radius: 8px;
+
+    padding: 9px 17px;
+
+    font-weight: 700;
+
+    transition: var(--transition);
+
+    box-shadow:
+        0 0 15px rgba(22, 119, 255, 0.15);
+
+}
+
+
+.btn-inferno:hover {
+
+    color: var(--white);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 25px rgba(22, 119, 255, 0.30);
+
+}
+
+
+/* =====================================================
+   MOBILE NAVBAR BUTTON
+   ===================================================== */
+
+.navbar-toggler {
+
+    border: 1px solid var(--border-blue);
+
+    color: var(--white);
+
+    padding: 7px 10px;
+
+}
+
+
+.navbar-toggler:focus {
+
+    box-shadow:
+        0 0 0 0.15rem
+        rgba(22, 119, 255, 0.25);
+
+}
+
+
+.navbar-toggler i {
+
+    font-size: 1.4rem;
+
+}
+
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.inferno-footer {
+
+    margin-top: 80px;
+
+    padding: 60px 0 25px;
+
+    background:
+        linear-gradient(
+            180deg,
+            var(--deep-blue),
+            var(--dark-black)
+        );
+
+    border-top: 1px solid var(--border-blue);
+
+}
+
+
+.footer-brand {
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 1.25rem;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.footer-brand span {
+
+    margin-right: 8px;
+
+}
+
+
+.footer-description {
+
+    margin-top: 15px;
+
+    max-width: 430px;
+
+    color: var(--muted-gray);
+
+    line-height: 1.7;
+
+}
+
+
+.footer-heading {
+
+    margin-bottom: 20px;
+
+    font-size: 0.95rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    color: var(--white);
+
+}
+
+
+.footer-links {
+
+    padding: 0;
+
+    margin: 0;
+
+    list-style: none;
+
+}
+
+
+.footer-links li {
+
+    margin-bottom: 10px;
+
+}
+
+
+.footer-links a,
+.footer-links span {
+
+    color: var(--muted-gray);
+
+    transition: var(--transition);
+
+}
+
+
+.footer-links a:hover {
+
+    color: var(--bright-blue);
+
+    padding-left: 4px;
+
+}
+
+
+.footer-contact {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+
+.footer-contact li {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 12px;
+
+    color: var(--muted-gray);
+
+    font-size: 0.85rem;
+
+}
+
+
+.footer-contact i {
+
+    color: var(--bright-blue);
+
+}
+
+
+/* =====================================================
+   SOCIAL LINKS
+   ===================================================== */
+
+.social-links {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+}
+
+
+.social-links a {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 38px;
+
+    height: 38px;
+
+    color: var(--light-gray);
+
+    background: rgba(255,255,255,0.04);
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 8px;
+
+    transition: var(--transition);
+
+}
+
+
+.social-links a:hover {
+
+    color: var(--white);
+
+    background: var(--electric-blue);
+
+    border-color: var(--electric-blue);
+
+    transform: translateY(-3px);
+
+}
+
+
+/* =====================================================
+   FOOTER BOTTOM
+   ===================================================== */
+
+.footer-line {
+
+    margin: 40px 0 20px;
+
+    border-color: var(--border-blue);
+
+}
+
+
+.footer-bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.footer-bottom p {
+
+    margin: 0;
+
+    color: var(--muted-gray);
+
+    font-size: 0.8rem;
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+
+        padding-top: 15px;
+
+        padding-bottom: 10px;
+
+    }
+
+    .nav-link {
+
+        padding: 11px 5px !important;
+
+    }
+
+    .nav-link::after {
+
+        left: 5px;
+
+        right: auto;
+
+        width: 30px;
+
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .inferno-brand {
+
+        font-size: 0.95rem;
+
+    }
+
+    .brand-flame {
+
+        font-size: 1.4rem;
+
+    }
+
+    .footer-bottom {
+
+        flex-direction: column;
+
+    }
+
+}
+/* =====================================================
+   ADMIN PANEL
+   ===================================================== */
+
+.admin-page {
+    min-height: 80vh;
+}
+
+
+.admin-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.admin-header h1 {
+
+    margin: 5px 0;
+
+    font-size: clamp(
+        2rem,
+        4vw,
+        3rem
+    );
+
+}
+
+
+.admin-header p {
+
+    margin: 0;
+
+    color: var(--muted-gray);
+
+}
+
+
+.admin-stat-card {
+
+    position: relative;
+
+    padding: 25px;
+
+    min-height: 170px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(16,29,58,0.95),
+            rgba(5,9,20,0.95)
+        );
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 14px;
+
+    transition: var(--transition);
+
+}
+
+
+.admin-stat-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: var(--electric-blue);
+
+}
+
+
+.admin-stat-icon {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--bright-blue);
+
+    background:
+        rgba(22,119,255,0.10);
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 10px;
+
+    font-size: 1.2rem;
+
+}
+
+
+.admin-stat-card span {
+
+    color: var(--muted-gray);
+
+    font-size: 0.75rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+}
+
+
+.admin-stat-card strong {
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 2rem;
+
+}
+
+
+/* =====================================================
+   ADMIN MENU
+   ===================================================== */
+
+.admin-menu-card {
+
+    display: block;
+
+    padding: 28px;
+
+    background:
+        rgba(16,29,58,0.55);
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 14px;
+
+    transition: var(--transition);
+
+}
+
+
+.admin-menu-card:hover {
+
+    transform: translateY(-5px);
+
+    background:
+        rgba(22,119,255,0.08);
+
+    border-color: var(--electric-blue);
+
+}
+
+
+.admin-menu-card > i {
+
+    color: var(--bright-blue);
+
+    font-size: 1.6rem;
+
+}
+
+
+.admin-menu-card h4 {
+
+    margin-top: 18px;
+
+    font-size: 1rem;
+
+}
+
+
+.admin-menu-card p {
+
+    margin: 0;
+
+    color: var(--muted-gray);
+
+    font-size: 0.8rem;
+
+}
+
+
+/* =====================================================
+   ADMIN TABLE
+   ===================================================== */
+
+.admin-table-wrapper {
+
+    overflow: hidden;
+
+    background:
+        rgba(5,9,20,0.7);
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 14px;
+
+}
+
+
+.admin-table {
+
+    margin: 0;
+
+    color: var(--light-gray);
+
+    vertical-align: middle;
+
+}
+
+
+.admin-table thead {
+
+    background:
+        rgba(22,119,255,0.08);
+
+}
+
+
+.admin-table th {
+
+    padding: 17px;
+
+    color: var(--muted-gray);
+
+    border-bottom:
+        1px solid var(--border-blue);
+
+    font-size: 0.7rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+}
+
+
+.admin-table td {
+
+    padding: 17px;
+
+    color: var(--light-gray);
+
+    background: transparent;
+
+    border-color:
+        rgba(70,130,180,0.12);
+
+    font-size: 0.82rem;
+
+}
+
+
+.admin-table tbody tr {
+
+    transition: var(--transition);
+
+}
+
+
+.admin-table tbody tr:hover {
+
+    background:
+        rgba(22,119,255,0.04);
+
+}
+
+
+.admin-game-badge {
+
+    display: inline-block;
+
+    padding: 5px 9px;
+
+    color: #72b3ff;
+
+    background:
+        rgba(22,119,255,0.10);
+
+    border-radius: 5px;
+
+    font-size: 0.65rem;
+
+    font-weight: 700;
+
+}
+
+
+.admin-status {
+
+    color: #63e6a1;
+
+    font-size: 0.65rem;
+
+    font-weight: 800;
+
+}
+
+
+/* =====================================================
+   ADMIN FORM
+   ===================================================== */
+
+.admin-form-card {
+
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(16,29,58,0.85),
+            rgba(5,9,20,0.85)
+        );
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 15px;
+
+}
+
+
+.form-card-title {
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: flex-start;
+
+    margin-bottom: 30px;
+
+    padding-bottom: 20px;
+
+    border-bottom:
+        1px solid var(--border-blue);
+
+}
+
+
+.form-card-title > i {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: var(--bright-blue);
+
+    background:
+        rgba(22,119,255,0.10);
+
+    border-radius: 9px;
+
+}
+
+
+.form-card-title h3 {
+
+    margin: 0;
+
+    font-size: 1rem;
+
+}
+
+
+.form-card-title p {
+
+    margin: 5px 0 0;
+
+    color: var(--muted-gray);
+
+    font-size: 0.75rem;
+
+}
+
+
+.form-label {
+
+    margin-bottom: 8px;
+
+    color: var(--light-gray);
+
+    font-size: 0.78rem;
+
+    font-weight: 600;
+
+}
+
+
+.inferno-input {
+
+    color: var(--white) !important;
+
+    background:
+        rgba(5,9,20,0.7) !important;
+
+    border: 1px solid
+        var(--border-blue) !important;
+
+    border-radius: 8px !important;
+
+    padding: 11px 13px !important;
+
+}
+
+
+.inferno-input:focus {
+
+    border-color:
+        var(--electric-blue) !important;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(22,119,255,0.10) !important;
+
+}
+
+
+.inferno-input::placeholder {
+
+    color: #65738b;
+
+}
+
+
+select.inferno-input option {
+
+    background: var(--dark-black);
+
+    color: var(--white);
+
+}
+
+
+/* =====================================================
+   CAPACITY PREVIEW
+   ===================================================== */
+
+.capacity-preview {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    color: var(--light-gray);
+
+    background:
+        rgba(22,119,255,0.07);
+
+    border: 1px solid
+        rgba(22,119,255,0.20);
+
+    border-radius: 8px;
+
+    font-size: 0.8rem;
+
+}
+
+
+.capacity-preview i {
+
+    color: var(--bright-blue);
+
+}
+
+
+/* =====================================================
+   ROADMAP
+   ===================================================== */
+
+.roadmap-row {
+
+    display: grid;
+
+    grid-template-columns:
+        42px 1fr 220px 45px;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.roadmap-number {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--white);
+
+    background:
+        rgba(22,119,255,0.12);
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 8px;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 0.75rem;
+
+}
+
+
+.admin-submit-area {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    margin-top: 30px;
+
+    padding-bottom: 30px;
+
+}
+
+
+/* =====================================================
+   ADMIN RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 991px) {
+
+    .admin-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .roadmap-row {
+
+        grid-template-columns:
+            42px 1fr;
+
+    }
+
+
+    .roadmap-row select {
+
+        grid-column: 2;
+
+    }
+
+
+    .roadmap-row button {
+
+        grid-column: 2;
+
+        justify-self: start;
+
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .admin-form-card {
+
+        padding: 20px;
+
+    }
+
+
+    .admin-submit-area {
+
+        flex-direction: column;
+
+    }
+
+
+    .admin-submit-area .btn {
+
+        width: 100%;
+
+    }
+
+}
+/* =====================================================
+   AUTHENTICATION
+   ===================================================== */
+
+.auth-page {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px 15px;
+
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            rgba(22,119,255,0.12),
+            transparent 35%
+        ),
+        var(--dark-black);
+
+}
+
+
+.auth-container {
+
+    width: 100%;
+
+    max-width: 460px;
+
+}
+
+
+.auth-brand {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+}
+
+
+.auth-fire {
+
+    font-size: 3rem;
+
+    margin-bottom: 10px;
+
+}
+
+
+.auth-brand h1 {
+
+    margin: 0;
+
+    color: var(--white);
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 1.8rem;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+}
+
+
+.auth-brand p {
+
+    margin-top: 8px;
+
+    color: var(--muted-gray);
+
+    font-size: 0.8rem;
+
+}
+
+
+.auth-card {
+
+    padding: 35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(16,29,58,0.95),
+            rgba(5,9,20,0.98)
+        );
+
+    border: 1px solid var(--border-blue);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,0.45);
+
+}
+
+
+.auth-card h2 {
+
+    margin: 0;
+
+    font-size: 1.5rem;
+
+}
+
+
+.auth-subtitle {
+
+    margin: 7px 0 25px;
+
+    color: var(--muted-gray);
+
+    font-size: 0.8rem;
+
+}
+
+
+.auth-footer {
+
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top:
+        1px solid
+        rgba(70,130,180,0.15);
+
+    text-align: center;
+
+    color: var(--muted-gray);
+
+    font-size: 0.8rem;
+
+}
+
+
+.auth-footer a {
+
+    color: var(--bright-blue);
+
+    font-weight: 700;
+
+}
+
+
+.auth-footer a:hover {
+
+    color: #74b9ff;
+
+}
+
+
+.auth-card .alert {
+
+    border-radius: 8px;
+
+    font-size: 0.78rem;
+
+}
+
+
+@media (max-width: 576px) {
+
+    .auth-card {
+
+        padding: 25px 20px;
+
+    }
+
+
+    .auth-brand h1 {
+
+        font-size: 1.4rem;
+
+    }
+
+}
+/* =====================================================
+   TOURNAMENT DETAILS PAGE
+   INFERNO LEGEND DARK ESPORTS THEME
+   ===================================================== */
+
+.tournament-page {
+    position: relative;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(22, 119, 255, 0.16),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 10% 45%,
+            rgba(70, 130, 180, 0.08),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #050914 0%,
+            #071426 50%,
+            #050914 100%
+        );
+}
+
+
+/* =====================================================
+   TOURNAMENT HEADER
+   ===================================================== */
+
+.tournament-page .tournament-header {
+    padding-top: 35px;
+    padding-bottom: 20px;
+}
+
+.tournament-page .tournament-game {
+    color: var(--bright-blue);
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.tournament-page .tournament-title {
+    margin-top: 8px;
+    color: var(--white);
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1.15;
+}
+
+.tournament-page .tournament-type {
+    margin-top: 12px;
+    color: var(--muted-gray);
+    font-size: 1rem;
+}
+
+
+/* =====================================================
+   DARK TOURNAMENT CARDS
+   ===================================================== */
+
+.tournament-page .card {
+    color: var(--light-gray);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(16, 29, 58, 0.92),
+            rgba(5, 9, 20, 0.96)
+        ) !important;
+
+    border: 1px solid var(--border-blue) !important;
+    border-radius: 14px !important;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.25);
+
+    transition: var(--transition);
+}
+
+.tournament-page .card:hover {
+    border-color: rgba(22, 119, 255, 0.65) !important;
+
+    box-shadow:
+        0 15px 50px rgba(22, 119, 255, 0.10);
+}
+
+
+/* =====================================================
+   CARD HEADINGS
+   ===================================================== */
+
+.tournament-page .card h3 {
+    color: var(--white) !important;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.tournament-page .card p {
+    color: var(--light-gray) !important;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   MATCHES
+   ===================================================== */
+
+.tournament-page .match-card {
+    padding: 18px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(7, 20, 38, 0.95),
+            rgba(5, 9, 20, 0.95)
+        );
+
+    border: 1px solid #1c3d66;
+    border-radius: 10px;
+
+    transition: var(--transition);
+}
+
+.tournament-page .match-card:hover {
+    border-color: var(--electric-blue);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 30px rgba(22, 119, 255, 0.12);
+}
+
+.tournament-page .match-number {
+    color: var(--bright-blue);
+
+    font-size: 0.72rem;
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+.tournament-page .match-name {
+    margin-top: 4px;
+
+    color: var(--white);
+
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.tournament-page .match-info {
+    margin-top: 6px;
+
+    color: #7fa4ce;
+
+    font-size: 0.78rem;
+}
+
+.tournament-page .match-status {
+    padding: 6px 11px;
+
+    color: var(--bright-blue);
+
+    background: rgba(11, 31, 58, 0.9);
+
+    border: 1px solid #24415f;
+    border-radius: 20px;
+
+    font-size: 0.65rem;
+    font-weight: 800;
+
+    text-transform: uppercase;
+}
+
+
+/* =====================================================
+   TOURNAMENT INFORMATION
+   ===================================================== */
+
+.tournament-page .tournament-info-card {
+    position: sticky;
+    top: 100px;
+}
+
+.tournament-page .info-item {
+    margin-bottom: 22px;
+}
+
+.tournament-page .info-label {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: var(--muted-gray);
+
+    font-size: 0.75rem;
+}
+
+.tournament-page .info-value {
+    color: var(--white);
+
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+
+/* =====================================================
+   REGISTER BUTTON
+   ===================================================== */
+
+.tournament-page .register-btn {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+    padding: 13px 18px;
+
+    color: var(--white) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1677FF,
+            #1557C0
+        ) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+
+    border-radius: 9px !important;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 0 20px rgba(22, 119, 255, 0.15);
+
+    transition: var(--transition);
+}
+
+.tournament-page .register-btn:hover {
+    color: var(--white) !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 30px rgba(22, 119, 255, 0.30);
+}
+
+
+/* =====================================================
+   LEADERBOARD
+   ===================================================== */
+
+.tournament-page .table {
+    color: var(--light-gray) !important;
+
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--light-gray);
+    --bs-table-border-color: rgba(70, 130, 180, 0.15);
+}
+
+.tournament-page .table thead th {
+    padding: 14px 10px;
+
+    color: var(--muted-gray) !important;
+
+    background: transparent !important;
+
+    border-bottom: 1px solid var(--border-blue) !important;
+
+    font-size: 0.72rem;
+
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.tournament-page .table tbody td {
+    padding: 14px 10px;
+
+    color: var(--light-gray) !important;
+
+    background: transparent !important;
+
+    border-color: rgba(70, 130, 180, 0.12) !important;
+}
+
+.tournament-page .table tbody tr:hover {
+    background: rgba(22, 119, 255, 0.04) !important;
+}
+
+.tournament-page .rank-number {
+    color: var(--bright-blue);
+
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.tournament-page .team-name {
+    color: var(--white);
+
+    font-weight: 800;
+}
+
+.tournament-page .total-points {
+    color: #4ade80;
+
+    font-weight: 900;
+}
+
+
+/* =====================================================
+   SECONDARY TEXT
+   ===================================================== */
+
+.tournament-page .text-secondary {
+    color: var(--muted-gray) !important;
+}
+
+.tournament-page .text-primary {
+    color: var(--bright-blue) !important;
+}
+
+
+/* =====================================================
+   EMPTY STATES
+   ===================================================== */
+
+.tournament-page .empty-state {
+    padding: 25px;
+
+    color: #7fa4ce;
+
+    text-align: center;
+
+    background: rgba(5, 9, 20, 0.35);
+
+    border: 1px dashed #24415f;
+
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   TOURNAMENT PAGE RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 991px) {
+
+    .tournament-page .tournament-info-card {
+        position: static;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .tournament-page .tournament-title {
+        font-size: 2rem;
+    }
+
+    .tournament-page .card {
+        border-radius: 10px !important;
+    }
+
+}
